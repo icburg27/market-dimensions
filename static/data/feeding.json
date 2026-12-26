@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-24",
  "entry": "2026-08-25",
  "pocket": [
   "NVDA",
@@ -8,92 +8,92 @@
  "ranking": [
   {
    "ticker": "TSM",
-   "score": 0.829,
-   "d_score": -0.029,
-   "r_1w": 7.28,
-   "r_4w": 0.84,
-   "r_entry": -14.92,
+   "score": 0.825,
+   "d_score": -0.004,
+   "r_1w": -2.51,
+   "r_4w": 1.69,
+   "r_entry": -16.59,
    "arm": "feeding"
   },
   {
    "ticker": "ETN",
-   "score": 0.801,
-   "d_score": -0.042,
-   "r_1w": 4.67,
-   "r_4w": 1.44,
-   "r_entry": -17.95,
+   "score": 0.802,
+   "d_score": -0.004,
+   "r_1w": 1.09,
+   "r_4w": 5.5,
+   "r_entry": -17.97,
    "arm": "feeding"
   },
   {
    "ticker": "AVGO",
-   "score": 0.773,
-   "d_score": -0.0,
-   "r_1w": 11.47,
-   "r_4w": 12.81,
-   "r_entry": 9.63,
+   "score": 0.775,
+   "d_score": 0.004,
+   "r_1w": 2.4,
+   "r_4w": 32.41,
+   "r_entry": 11.69,
    "arm": "feeding"
   },
   {
    "ticker": "VRT",
-   "score": 0.764,
-   "d_score": -0.006,
-   "r_1w": 11.33,
-   "r_4w": 3.69,
-   "r_entry": -24.96,
+   "score": 0.772,
+   "d_score": 0.009,
+   "r_1w": -2.51,
+   "r_4w": 7.03,
+   "r_entry": -27.41,
    "arm": "feeding"
   },
   {
    "ticker": "ANET",
-   "score": 0.757,
-   "d_score": -0.007,
-   "r_1w": 19.33,
-   "r_4w": 19.31,
-   "r_entry": 18.47,
+   "score": 0.758,
+   "d_score": -0.006,
+   "r_1w": 6.77,
+   "r_4w": 43.02,
+   "r_entry": 22.84,
    "arm": "feeding"
   },
   {
    "ticker": "SMCI",
-   "score": 0.739,
-   "d_score": -0.009,
-   "r_1w": 20.76,
-   "r_4w": 9.31,
-   "r_entry": -32.24,
+   "score": 0.735,
+   "d_score": -0.01,
+   "r_1w": 8.81,
+   "r_4w": 18.75,
+   "r_entry": -28.03,
    "arm": "controls"
   },
   {
-   "ticker": "VST",
-   "score": 0.616,
-   "d_score": 0.011,
-   "r_1w": 11.49,
-   "r_4w": 12.65,
-   "r_entry": 0.59,
-   "arm": "pruned"
-  },
-  {
    "ticker": "AMD",
-   "score": 0.588,
-   "d_score": -0.0,
-   "r_1w": 22.02,
-   "r_4w": 4.83,
-   "r_entry": 7.01,
+   "score": 0.604,
+   "d_score": 0.014,
+   "r_1w": -5.14,
+   "r_4w": 18.49,
+   "r_entry": 0.39,
    "arm": "pocket"
   },
   {
+   "ticker": "VST",
+   "score": 0.6,
+   "d_score": -0.022,
+   "r_1w": 9.77,
+   "r_4w": 22.6,
+   "r_entry": 6.98,
+   "arm": "pruned"
+  },
+  {
    "ticker": "CEG",
-   "score": 0.576,
-   "d_score": 0.026,
-   "r_1w": 21.13,
-   "r_4w": 8.59,
-   "r_entry": -1.68,
+   "score": 0.579,
+   "d_score": -0.001,
+   "r_1w": 4.71,
+   "r_4w": 19.29,
+   "r_entry": 0.83,
    "arm": "pruned"
   },
   {
    "ticker": "NVDA",
-   "score": 0.508,
-   "d_score": -0.016,
-   "r_1w": 10.73,
-   "r_4w": -3.26,
-   "r_entry": -33.69,
+   "score": 0.513,
+   "d_score": -0.002,
+   "r_1w": 2.95,
+   "r_4w": -5.0,
+   "r_entry": -33.41,
    "arm": "pocket"
   }
  ],
@@ -106,31 +106,31 @@
     "ANET",
     "ETN"
    ],
-   "r_entry": -5.95,
-   "r_4w": 7.62
+   "r_entry": -5.49,
+   "r_4w": 17.93
   },
   "pocket": {
    "names": [
     "NVDA",
     "AMD"
    ],
-   "r_entry": -13.34,
-   "r_4w": 0.79
+   "r_entry": -16.51,
+   "r_4w": 6.74
   },
   "pruned": {
    "names": [
     "VST",
     "CEG"
    ],
-   "r_entry": -0.55,
-   "r_4w": 10.62
+   "r_entry": 3.9,
+   "r_4w": 20.94
   },
   "plumbing": {
    "names": [
     "JPM"
    ],
-   "r_entry": -14.71,
-   "r_4w": -4.99
+   "r_entry": -12.67,
+   "r_4w": -1.65
   },
   "controls": {
    "names": [
@@ -138,19 +138,22 @@
     "WMT",
     "AAPL"
    ],
-   "r_entry": -2.56,
-   "r_4w": 0.88
+   "r_entry": 0.63,
+   "r_4w": 3.49
   }
  },
  "body": {
-  "r_4w": -1.4,
-  "r_entry": -3.89
+  "r_4w": -1.17,
+  "r_entry": -2.33
  },
  "feeding_now": [
-  "VST",
-  "CEG"
+  "AVGO",
+  "VRT",
+  "AMD"
  ],
- "dieback": [],
+ "dieback": [
+  "NVDA"
+ ],
  "surprise": [
   "VST",
   "CEG"
